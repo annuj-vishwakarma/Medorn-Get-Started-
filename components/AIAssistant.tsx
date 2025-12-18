@@ -1,6 +1,6 @@
 
 import React, { useState, useRef, useEffect } from 'react';
-import { Send, Bot, User, Loader2, Sparkles } from 'lucide-react';
+import { Send, Bot, User, Loader2, Sparkles, ShieldCheck } from 'lucide-react';
 import { getAIResponse } from '../services/gemini';
 
 interface Message {
@@ -43,12 +43,13 @@ const AIAssistant: React.FC = () => {
             <Sparkles className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h3 className="font-bold text-slate-900 leading-none">Medorn AI</h3>
-            <span className="text-xs text-green-600 font-medium">Field Force Intelligence</span>
+            <h3 className="font-bold text-slate-900 leading-none">Medorn SmartGuide</h3>
+            <span className="text-xs text-green-600 font-medium">Instant Knowledge Base</span>
           </div>
         </div>
-        <div className="text-xs bg-indigo-100 text-indigo-700 px-2 py-1 rounded-full font-bold">
-          GEMINI 3 POWERED
+        <div className="flex items-center gap-2 text-[10px] bg-slate-200 text-slate-600 px-3 py-1.5 rounded-full font-bold uppercase tracking-wider">
+          <ShieldCheck className="w-3 h-3" />
+          Private & Local
         </div>
       </div>
 
@@ -73,7 +74,7 @@ const AIAssistant: React.FC = () => {
           <div className="flex justify-start">
             <div className="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 flex items-center space-x-2">
               <Loader2 className="w-4 h-4 text-indigo-600 animate-spin" />
-              <span className="text-xs text-slate-500 font-medium italic">Medorn is thinking...</span>
+              <span className="text-xs text-slate-500 font-medium italic">Searching Medorn knowledge...</span>
             </div>
           </div>
         )}
@@ -98,7 +99,7 @@ const AIAssistant: React.FC = () => {
           </button>
         </div>
         <p className="text-center text-[10px] text-slate-400 mt-2 font-medium">
-          Medorn AI can provide info on field reporting and sales management.
+          The SmartGuide provides instant information from the Medorn Technical Documentation.
         </p>
       </div>
     </div>
