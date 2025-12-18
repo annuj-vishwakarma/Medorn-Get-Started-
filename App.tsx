@@ -1,11 +1,11 @@
 
 import React, { useState } from 'react';
-import Sidebar from './components/Sidebar';
-import FeatureDetail from './components/FeatureDetail';
-import CaseStudyCard from './components/CaseStudyCard';
-import AIAssistant from './components/AIAssistant';
-import { NavSection } from './types';
-import { FEATURES, CASE_STUDIES, getIcon } from './constants';
+import Sidebar from './components/Sidebar.tsx';
+import FeatureDetail from './components/FeatureDetail.tsx';
+import CaseStudyCard from './components/CaseStudyCard.tsx';
+import AIAssistant from './components/AIAssistant.tsx';
+import { NavSection } from './types.ts';
+import { FEATURES, CASE_STUDIES, getIcon } from './constants.tsx';
 import { Search, Bell, UserCircle, Sparkles } from 'lucide-react';
 
 const App: React.FC = () => {

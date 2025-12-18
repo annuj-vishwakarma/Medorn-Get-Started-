@@ -8,7 +8,7 @@ import {
   Menu,
   X
 } from 'lucide-react';
-import { NavSection } from '../types';
+import { NavSection } from '../types.ts';
 
 interface SidebarProps {
   activeSection: NavSection;

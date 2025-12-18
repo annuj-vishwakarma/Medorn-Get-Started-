@@ -1,5 +1,5 @@
 
-import { FEATURES } from '../constants';
+import { FEATURES } from '../constants.tsx';
 
 /**
  * Simulates an AI response locally without requiring an API key.

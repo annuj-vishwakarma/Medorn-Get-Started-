@@ -1,7 +1,7 @@
 
 import React from 'react';
-import { Feature } from '../types';
-import { getIcon } from '../constants';
+import { Feature } from '../types.ts';
+import { getIcon } from '../constants.tsx';
 import { CheckCircle2, TrendingUp } from 'lucide-react';
 
 interface FeatureDetailProps {

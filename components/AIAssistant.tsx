@@ -1,7 +1,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { Send, Bot, User, Loader2, Sparkles, ShieldCheck } from 'lucide-react';
-import { getAIResponse } from '../services/gemini';
+import { getAIResponse } from '../services/gemini.ts';
 
 interface Message {
   role: 'user' | 'assistant';
