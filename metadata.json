@@ -1,0 +1,7 @@
+{
+  "name": "Medorn ERP Case Studies",
+  "description": "A modern, high-performance ERP case study and feature showcase platform with AI-driven insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
